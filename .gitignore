@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/
+
+# EEG data files (downloaded automatically by MNE, no need to commit)
+data/
+*.edf
+*.fif
+
+# Output plots
+*.png
+
+# OS
+.DS_Store
+Thumbs.db
